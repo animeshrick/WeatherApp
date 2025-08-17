@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    
+    <!-- Sun rays -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M100,20 L110,20 L110,40 L90,40 Z"/>
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M100,160 L110,160 L110,180 L90,180 Z"/>
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M20,100 L40,100 L40,110 L20,110 Z"/>
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M160,100 L180,100 L180,110 L160,110 Z"/>
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M35,35 L45,45 L35,55 L25,45 Z"/>
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M155,35 L165,45 L155,55 L145,45 Z"/>
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M35,165 L45,155 L35,145 L25,155 Z"/>
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M155,165 L165,155 L155,145 L145,155 Z"/>
+    
+    <!-- Main sun circle -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M70,70 A30,30 0 1,1 130,70 A30,30 0 1,1 70,70"/>
+    
+    <!-- Cloud -->
+    <path
+        android:fillColor="#87CEEB"
+        android:pathData="M40,120 A25,25 0 0,1 90,120 A20,20 0 0,1 110,100 A15,15 0 0,1 140,100 A20,20 0 0,1 160,120 A25,25 0 0,1 140,140 L60,140 A25,25 0 0,1 40,120"/>
+    
+    <!-- Rain drops -->
+    <path
+        android:fillColor="#4682B4"
+        android:pathData="M80,150 L85,160 L75,160 Z"/>
+    <path
+        android:fillColor="#4682B4"
+        android:pathData="M100,150 L105,160 L95,160 Z"/>
+    <path
+        android:fillColor="#4682B4"
+        android:pathData="M120,150 L125,160 L115,160 Z"/>
+</vector>
