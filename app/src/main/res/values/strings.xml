@@ -5,4 +5,7 @@
     <string name="get_weather">Get Weather</string>
     <string name="view_details">View Details</string>
     <string name="loading">Loading …</string>
+    <string name="image_description">Image Description</string>
+    <string name="time">Time</string>
+    <string name="city_name">City Name</string>
 </resources>

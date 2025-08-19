@@ -28,5 +28,19 @@ class Constants {
             Log.i("Readable Time: ", " -- $finalData")
             return finalData
         }
+
+        // 📅 Convert Unix timestamp (seconds) to readable date
+        fun toDateString2(
+            timestamp: Long,
+            pattern: String = "EEEE, MMMM dd",
+            timeZone: TimeZone = TimeZone.getDefault()
+        ): String {
+            val date = Date(timestamp * 1000) // convert seconds -> milliseconds
+            val formatter = SimpleDateFormat(pattern, Locale.getDefault())
+            formatter.timeZone = timeZone
+            val finalData = formatter.format(date)
+            Log.i("Readable Time: ", " -- $finalData")
+            return finalData
+        }
     }
 }

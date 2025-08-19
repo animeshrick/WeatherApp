@@ -1,7 +1,7 @@
 package com.weather_app
 
 import com.weather_app.ApiEndpoints.WEATHER_BY_CITY
-import com.weather_app.data.model.WeatherResponse
+import WeatherResponse
 import retrofit2.Call
 import retrofit2.http.GET
 import retrofit2.http.Url

@@ -10,7 +10,7 @@ import android.widget.Toast
 import androidx.navigation.fragment.findNavController
 import com.weather_app.ApiEndpoints
 import com.weather_app.R
-import com.weather_app.data.model.WeatherResponse
+import WeatherResponse
 import com.weather_app.data.remote.ApiClient
 import com.weather_app.databinding.FragmentHomeBinding
 import com.weather_app.utils.Constants
@@ -38,7 +38,7 @@ class HomeFragment : Fragment() {
         setupClickListeners()
 
         // Initially hide weather views
-        hideWeatherViews()
+//        hideWeatherViews()
     }
 
     private fun setupClickListeners() {
@@ -74,7 +74,7 @@ class HomeFragment : Fragment() {
         binding.tvCity.visibility = View.VISIBLE
         binding.tvTemperature.visibility = View.VISIBLE
         binding.time.visibility = View.VISIBLE
-//        binding.imageView.visibility = View.VISIBLE
+        binding.imageView.visibility = View.VISIBLE
         binding.btnDetails.visibility = View.VISIBLE
     }
 
@@ -84,9 +84,8 @@ class HomeFragment : Fragment() {
         binding.button.text = "Loading..."
 
         // API Call
-        ApiClient.apiInterface.getWeatherApiData(
-            ApiEndpoints.WEATHER_BY_CITY.replace("%", cityName)
-        ).enqueue(object : Callback<WeatherResponse> {
+        val url: String = ApiEndpoints.WEATHER_BY_CITY.replace("%", cityName)
+        ApiClient.apiInterface.getWeatherApiData(url).enqueue(object : Callback<WeatherResponse> {
             override fun onResponse(
                 call: Call<WeatherResponse>,
                 response: Response<WeatherResponse>
@@ -127,7 +126,7 @@ class HomeFragment : Fragment() {
 
         binding.tvCity.text = weatherData.name ?: "Unknown City"
 
-        val time: String = Constants.toDateString(weatherData.dt.toLong())
+        val time: String = Constants.toDateString2(weatherData.dt.toLong())
 
         binding.time.text = time
 

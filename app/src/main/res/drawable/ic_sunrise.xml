@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?attr/colorControlNormal">
+
+    <!-- Sun -->
+    <path
+        android:fillColor="@android:color/black"
+        android:pathData="M12,7a5,5 0,1 1,0 10,5 5,0 1,1,0 -10z" />
+
+    <!-- Horizon line -->
+    <path
+        android:strokeColor="@android:color/black"
+        android:strokeWidth="2"
+        android:pathData="M3,20h18" />
+
+    <!-- Up arrow (sunrise) -->
+    <path
+        android:strokeColor="@android:color/black"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M12,3v4M8,7l4,-4 4,4" />
+</vector>

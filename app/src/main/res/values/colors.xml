@@ -10,4 +10,8 @@
     <color name="blue">#0000FF</color>
     <color name="dark_gray">#FF333333</color>
     <color name="medium_gray">#FF666666</color>
+    <color name="app_base_color">#101524</color>
+    <color name="colorSecondary">#00BFA6</color>
+    <color name="colorSecondaryVariant">#009987</color>
+    <color name="sun_orange">#FF8C42</color>
 </resources>
